@@ -1,0 +1,27 @@
+target/
+.idea/
+*.iml
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
